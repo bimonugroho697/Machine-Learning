@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment (Sangat Penting!)
+venv/
+.venv/
+env/
+.env/
+
+# Data & Model Biner Besar
+# Model yang sudah dilatih (pkl, h5, joblib, dsb.)
+# Kecuali Anda ingin menyertakan model yang sangat kecil.
+# Berdasarkan struktur Anda:
+*.pkl
+*.joblib
+*.h5
+
+# Files Bawaan OS
+.DS_Store # Mac
+Thumbs.db # Windows
+
+# Visualisasi dan Hasil Sementara
+# learning_curve_ann.png, roc_test_rf.png, dll.
+# Jika Anda ingin menyertakan gambar ini di repo, hapus baris berikut:
+*.png
+*.jpg
+*.jpeg
+
+# Log dan Cache
+*.log
+.ipynb_checkpoints/
